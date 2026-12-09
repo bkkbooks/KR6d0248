@@ -8,32 +8,32 @@ body:
   hash: sha256:4e354c73ce64d03f63d3c1e6b9cf12d600de8f7ca262b0e1dd18bad2957d72b1
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法界安立圖卷中之上, id: KR6d0248_X_2a-juan-start, juan_n: 2a, jhead: 法界安立圖卷中之上}
-  - {type: 其他, offset: 7, content: 三徧觀三界, id: KR6d0248_X_2a-mulu-1, level: '1'}
-  - {type: 其他, offset: 12, content: 目次, id: KR6d0248_X_2a-mulu-2, level: '2'}
-  - {type: 其他, offset: 107, content: 釋總題, id: KR6d0248_X_2a-mulu-3, level: '2'}
-  - {type: 其他, offset: 196, content: 日天子宮殿, id: KR6d0248_X_2a-mulu-4, level: '3'}
-  - {type: 其他, offset: 339, content: 月天子宮殿, id: KR6d0248_X_2a-mulu-5, level: '3'}
-  - {type: 其他, offset: 482, content: 日月照用, id: KR6d0248_X_2a-mulu-6, level: '3'}
-  - {type: 其他, offset: 1058, content: 氣候寒暑, id: KR6d0248_X_2a-mulu-7, level: '3'}
-  - {type: 其他, offset: 1359, content: 星天宮殿圖, id: KR6d0248_X_2a-mulu-8, level: '3'}
-  - {type: 其他, offset: 1941, content: 四天王宮圖, id: KR6d0248_X_2a-mulu-9, level: '3'}
-  - {type: 其他, offset: 2270, content: 福報化生, id: KR6d0248_X_2a-mulu-10, level: '3'}
-  - {type: 其他, offset: 2437, content: 生天業因, id: KR6d0248_X_2a-mulu-11, level: '3'}
-  - {type: 其他, offset: 2534, content: 忉利天宮之圖, id: KR6d0248_X_2a-mulu-12, level: '3'}
-  - {type: 其他, offset: 4014, content: 業因, id: KR6d0248_X_2a-mulu-13, level: '3'}
-  - {type: 其他, offset: 4522, content: 三界次第安立之圖, id: KR6d0248_X_2a-mulu-14, level: '3'}
-  - {type: 其他, offset: 4530, content: 三界次第安立說, id: KR6d0248_X_2a-mulu-15, level: '3'}
-  - {type: 其他, offset: 5231, content: 諸天身壽, id: KR6d0248_X_2a-mulu-16, level: '3'}
-  - {type: 其他, offset: 6124, content: 諸天業因, id: KR6d0248_X_2a-mulu-17, level: '3'}
-  - {type: 其他, offset: 6386, content: 天人光明, id: KR6d0248_X_2a-mulu-18, level: '3'}
-  - {type: 其他, offset: 6734, content: 飲食精粗, id: KR6d0248_X_2a-mulu-19, level: '3'}
-  - {type: 其他, offset: 7112, content: 三界九地, id: KR6d0248_X_2a-mulu-20, level: '3'}
-  - {type: 其他, offset: 8300, content: 論諸天主, id: KR6d0248_X_2a-mulu-21, level: '3'}
-  - {type: 其他, offset: 8784, content: 四禪四地, id: KR6d0248_X_2a-mulu-22, level: '3'}
-  - {type: 其他, offset: 9426, content: 天有凡聖, id: KR6d0248_X_2a-mulu-23, level: '3'}
-  - {type: 其他, offset: 9701, content: 三界總別, id: KR6d0248_X_2a-mulu-24, level: '3'}
-  - {type: 其他, offset: 9864, content: 五衰退相, id: KR6d0248_X_2a-mulu-25, level: '3'}
-  - {type: 其他, offset: 10347, content: 心生六道圖, id: KR6d0248_X_2a-mulu-26, level: '3'}
+  - {type: 'cbeta:mulu', offset: 7, content: 三徧觀三界, id: KR6d0248_X_2a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12, content: 目次, id: KR6d0248_X_2a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 107, content: 釋總題, id: KR6d0248_X_2a-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 196, content: 日天子宮殿, id: KR6d0248_X_2a-mulu-4, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 339, content: 月天子宮殿, id: KR6d0248_X_2a-mulu-5, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 482, content: 日月照用, id: KR6d0248_X_2a-mulu-6, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1058, content: 氣候寒暑, id: KR6d0248_X_2a-mulu-7, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1359, content: 星天宮殿圖, id: KR6d0248_X_2a-mulu-8, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1941, content: 四天王宮圖, id: KR6d0248_X_2a-mulu-9, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2270, content: 福報化生, id: KR6d0248_X_2a-mulu-10, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2437, content: 生天業因, id: KR6d0248_X_2a-mulu-11, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2534, content: 忉利天宮之圖, id: KR6d0248_X_2a-mulu-12, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4014, content: 業因, id: KR6d0248_X_2a-mulu-13, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4522, content: 三界次第安立之圖, id: KR6d0248_X_2a-mulu-14, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4530, content: 三界次第安立說, id: KR6d0248_X_2a-mulu-15, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5231, content: 諸天身壽, id: KR6d0248_X_2a-mulu-16, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6124, content: 諸天業因, id: KR6d0248_X_2a-mulu-17, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6386, content: 天人光明, id: KR6d0248_X_2a-mulu-18, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6734, content: 飲食精粗, id: KR6d0248_X_2a-mulu-19, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7112, content: 三界九地, id: KR6d0248_X_2a-mulu-20, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8300, content: 論諸天主, id: KR6d0248_X_2a-mulu-21, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8784, content: 四禪四地, id: KR6d0248_X_2a-mulu-22, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9426, content: 天有凡聖, id: KR6d0248_X_2a-mulu-23, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9701, content: 三界總別, id: KR6d0248_X_2a-mulu-24, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9864, content: 五衰退相, id: KR6d0248_X_2a-mulu-25, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10347, content: 心生六道圖, id: KR6d0248_X_2a-mulu-26, level: '3', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 10660, content: 法界安立圖卷中之上, id: KR6d0248_X_2a-juan-end, juan_n: 2a, jhead: 法界安立圖卷中之上}
 metadata:
   title: 法界安立圖
@@ -43,4 +43,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X57/X57n0972.xml
     old_id: X57n0972
-hash: sha256:1ec6307a7327206899550bf493e6be79d04f49879579248d25bf2d6219d039d7
+hash: sha256:8e02b1ace27db1a328a0a5e217a0b58a7da60683fc1e98aa7885d7100e848339

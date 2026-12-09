@@ -8,27 +8,27 @@ body:
   hash: sha256:e73e21142715ab35217678c33795f08bce0d572586dba9fb47b052f960cb14cf
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法界安立圖卷中之下, id: KR6d0248_X_2b-juan-start, juan_n: 2b, jhead: 法界安立圖卷中之下}
-  - {type: 其他, offset: 7, content: 四大千劫量, id: KR6d0248_X_2b-mulu-1, level: '1'}
-  - {type: 其他, offset: 12, content: 目次, id: KR6d0248_X_2b-mulu-2, level: '2'}
-  - {type: 其他, offset: 105, content: 千世界圖, id: KR6d0248_X_2b-mulu-3, level: '2'}
-  - {type: 其他, offset: 109, content: 大千世界說, id: KR6d0248_X_2b-mulu-4, level: '2'}
-  - {type: 其他, offset: 1369, content: 大千攝禪之圖, id: KR6d0248_X_2b-mulu-5, level: '2'}
-  - {type: 其他, offset: 1375, content: 大千增數之圖, id: KR6d0248_X_2b-mulu-6, level: '2'}
-  - {type: 其他, offset: 1550, content: 劫量總名, id: KR6d0248_X_2b-mulu-7, level: '2'}
-  - {type: 其他, offset: 1725, content: 成劫, id: KR6d0248_X_2b-mulu-8, level: '2'}
-  - {type: 其他, offset: 2583, content: 住劫, id: KR6d0248_X_2b-mulu-9, level: '2'}
-  - {type: 其他, offset: 3693, content: 壞劫, id: KR6d0248_X_2b-mulu-10, level: '2'}
-  - {type: 其他, offset: 4624, content: 空劫, id: KR6d0248_X_2b-mulu-11, level: '2'}
-  - {type: 其他, offset: 4692, content: 大劫成壞循環之圖, id: KR6d0248_X_2b-mulu-12, level: '2'}
-  - {type: 其他, offset: 5024, content: 小劫增減循環之圖, id: KR6d0248_X_2b-mulu-13, level: '2'}
-  - {type: 其他, offset: 6248, content: 增劫, id: KR6d0248_X_2b-mulu-14, level: '2'}
-  - {type: 其他, offset: 6333, content: 減劫, id: KR6d0248_X_2b-mulu-15, level: '2'}
-  - {type: 其他, offset: 6464, content: 增劫四輪王, id: KR6d0248_X_2b-mulu-16, level: '2'}
-  - {type: 其他, offset: 6771, content: 減劫小三災, id: KR6d0248_X_2b-mulu-17, level: '2'}
-  - {type: 其他, offset: 8387, content: 大三災相, id: KR6d0248_X_2b-mulu-18, level: '2'}
-  - {type: 其他, offset: 8980, content: 三災經劫圖, id: KR6d0248_X_2b-mulu-19, level: '2'}
-  - {type: 其他, offset: 9415, content: 三大劫佛興之圖, id: KR6d0248_X_2b-mulu-20, level: '2'}
-  - {type: 其他, offset: 10177, content: 紀劫年數, id: KR6d0248_X_2b-mulu-21, level: '2'}
+  - {type: 'cbeta:mulu', offset: 7, content: 四大千劫量, id: KR6d0248_X_2b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12, content: 目次, id: KR6d0248_X_2b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 105, content: 千世界圖, id: KR6d0248_X_2b-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 109, content: 大千世界說, id: KR6d0248_X_2b-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1369, content: 大千攝禪之圖, id: KR6d0248_X_2b-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1375, content: 大千增數之圖, id: KR6d0248_X_2b-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1550, content: 劫量總名, id: KR6d0248_X_2b-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1725, content: 成劫, id: KR6d0248_X_2b-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2583, content: 住劫, id: KR6d0248_X_2b-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3693, content: 壞劫, id: KR6d0248_X_2b-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4624, content: 空劫, id: KR6d0248_X_2b-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4692, content: 大劫成壞循環之圖, id: KR6d0248_X_2b-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5024, content: 小劫增減循環之圖, id: KR6d0248_X_2b-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6248, content: 增劫, id: KR6d0248_X_2b-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6333, content: 減劫, id: KR6d0248_X_2b-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6464, content: 增劫四輪王, id: KR6d0248_X_2b-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6771, content: 減劫小三災, id: KR6d0248_X_2b-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8387, content: 大三災相, id: KR6d0248_X_2b-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8980, content: 三災經劫圖, id: KR6d0248_X_2b-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9415, content: 三大劫佛興之圖, id: KR6d0248_X_2b-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10177, content: 紀劫年數, id: KR6d0248_X_2b-mulu-21, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 10913, content: 法界安立圖卷中之下, id: KR6d0248_X_2b-juan-end, juan_n: 2b, jhead: 法界安立圖卷中之下}
 metadata:
   title: 法界安立圖
@@ -38,4 +38,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X57/X57n0972.xml
     old_id: X57n0972
-hash: sha256:1ac5815b87b05ed7d25761a2d80f240ec668136ed3234462291a63da10643e48
+hash: sha256:394184ff39215d89860f1953b2faa36ff6eb0719b0dd9bd826c6498a7df63824

@@ -8,33 +8,33 @@ body:
   hash: sha256:11f0c4c7533c8713f010051685f85488f6d0d9a5e6556a039c1dfa2fdce28ad3
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法界安立圖卷上之下, id: KR6d0248_X_1b-juan-start, juan_n: 1b, jhead: 法界安立圖卷上之下}
-  - {type: 其他, offset: 8, content: 二廣步大地, id: KR6d0248_X_1b-mulu-1, level: '1'}
-  - {type: 其他, offset: 13, content: 目次, id: KR6d0248_X_1b-mulu-2, level: '2'}
-  - {type: 其他, offset: 121, content: 四大部洲圖, id: KR6d0248_X_1b-mulu-3, level: '2'}
-  - {type: 其他, offset: 203, content: 四大部洲說, id: KR6d0248_X_1b-mulu-4, level: '2'}
-  - {type: 其他, offset: 1924, content: 業因, id: KR6d0248_X_1b-mulu-5, level: '2'}
-  - {type: 其他, offset: 2706, content: 捨報相, id: KR6d0248_X_1b-mulu-6, level: '2'}
-  - {type: 其他, offset: 3664, content: 九山八海圖, id: KR6d0248_X_1b-mulu-7, level: '2'}
-  - {type: 其他, offset: 3669, content: 九山八海說, id: KR6d0248_X_1b-mulu-8, level: '2'}
-  - {type: 其他, offset: 4522, content: 地動緣, id: KR6d0248_X_1b-mulu-9, level: '2'}
-  - {type: 其他, offset: 4929, content: 龍王國, id: KR6d0248_X_1b-mulu-10, level: '2'}
-  - {type: 其他, offset: 5496, content: 迦樓羅國, id: KR6d0248_X_1b-mulu-11, level: '2'}
-  - {type: 其他, offset: 5752, content: 阿修羅國, id: KR6d0248_X_1b-mulu-12, level: '2'}
-  - {type: 其他, offset: 6166, content: 天與修羅鬬戰, id: KR6d0248_X_1b-mulu-13, level: '2'}
-  - {type: 其他, offset: 7588, content: 身量, id: KR6d0248_X_1b-mulu-14, level: '2'}
-  - {type: 其他, offset: 8035, content: 業因, id: KR6d0248_X_1b-mulu-15, level: '2'}
-  - {type: 其他, offset: 8341, content: 地獄總名, id: KR6d0248_X_1b-mulu-16, level: '2'}
-  - {type: 其他, offset: 8504, content: 一八熱地獄圖, id: KR6d0248_X_1b-mulu-17, level: '3'}
-  - {type: 其他, offset: 8510, content: 熱地獄者, id: KR6d0248_X_1b-mulu-18, level: '4'}
-  - {type: 其他, offset: 8903, content: 十六遊增小地獄圖, id: KR6d0248_X_1b-mulu-19, level: '4'}
-  - {type: 其他, offset: 9210, content: 苦報相, id: KR6d0248_X_1b-mulu-20, level: '4'}
-  - {type: 其他, offset: 10042, content: 二八寒地獄圖, id: KR6d0248_X_1b-mulu-21, level: '3'}
-  - {type: 其他, offset: 10613, content: 三邊小地獄, id: KR6d0248_X_1b-mulu-22, level: '3'}
-  - {type: 其他, offset: 10708, content: 出地獄, id: KR6d0248_X_1b-mulu-23, level: '2'}
-  - {type: 其他, offset: 10827, content: 業因, id: KR6d0248_X_1b-mulu-24, level: '2'}
-  - {type: 其他, offset: 11120, content: 閻王住處, id: KR6d0248_X_1b-mulu-25, level: '2'}
-  - {type: 其他, offset: 11388, content: 餓鬼, id: KR6d0248_X_1b-mulu-26, level: '2'}
-  - {type: 其他, offset: 11593, content: 畜生, id: KR6d0248_X_1b-mulu-27, level: '2'}
+  - {type: 'cbeta:mulu', offset: 8, content: 二廣步大地, id: KR6d0248_X_1b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13, content: 目次, id: KR6d0248_X_1b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 121, content: 四大部洲圖, id: KR6d0248_X_1b-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 203, content: 四大部洲說, id: KR6d0248_X_1b-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1924, content: 業因, id: KR6d0248_X_1b-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2706, content: 捨報相, id: KR6d0248_X_1b-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3664, content: 九山八海圖, id: KR6d0248_X_1b-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3669, content: 九山八海說, id: KR6d0248_X_1b-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4522, content: 地動緣, id: KR6d0248_X_1b-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4929, content: 龍王國, id: KR6d0248_X_1b-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5496, content: 迦樓羅國, id: KR6d0248_X_1b-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5752, content: 阿修羅國, id: KR6d0248_X_1b-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6166, content: 天與修羅鬬戰, id: KR6d0248_X_1b-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7588, content: 身量, id: KR6d0248_X_1b-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8035, content: 業因, id: KR6d0248_X_1b-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8341, content: 地獄總名, id: KR6d0248_X_1b-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8504, content: 一八熱地獄圖, id: KR6d0248_X_1b-mulu-17, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8510, content: 熱地獄者, id: KR6d0248_X_1b-mulu-18, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8903, content: 十六遊增小地獄圖, id: KR6d0248_X_1b-mulu-19, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9210, content: 苦報相, id: KR6d0248_X_1b-mulu-20, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10042, content: 二八寒地獄圖, id: KR6d0248_X_1b-mulu-21, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10613, content: 三邊小地獄, id: KR6d0248_X_1b-mulu-22, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10708, content: 出地獄, id: KR6d0248_X_1b-mulu-23, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10827, content: 業因, id: KR6d0248_X_1b-mulu-24, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11120, content: 閻王住處, id: KR6d0248_X_1b-mulu-25, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11388, content: 餓鬼, id: KR6d0248_X_1b-mulu-26, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11593, content: 畜生, id: KR6d0248_X_1b-mulu-27, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 11778, content: 法界安立圖卷上之下, id: KR6d0248_X_1b-juan-end, juan_n: 1b, jhead: 法界安立圖卷上之下}
 metadata:
   title: 法界安立圖
@@ -44,4 +44,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X57/X57n0972.xml
     old_id: X57n0972
-hash: sha256:ee5dd50ce118a058e49036c66ff2a34cf3e74dd7a977bf9065e76def2edff4f3
+hash: sha256:6b6ebdfa60d4ce4a56db29f7c443f9a5df1009ba2c6433619a59368aa588f691

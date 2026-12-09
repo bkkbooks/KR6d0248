@@ -8,25 +8,25 @@ body:
   hash: sha256:09ebf7f98d2b57612d97851b406e10ad8faf34ac0f90bd568454240866e006f5
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法界安立圖卷上之上, id: KR6d0248_X_1a-juan-start, juan_n: 1a, jhead: 法界安立圖卷上之上}
-  - {type: 其他, offset: 8, content: 一略明南洲, id: KR6d0248_X_1a-mulu-1, level: '1'}
-  - {type: 其他, offset: 13, content: 佛興緣, id: KR6d0248_X_1a-mulu-2, level: '2'}
-  - {type: 其他, offset: 213, content: 賢劫緣, id: KR6d0248_X_1a-mulu-3, level: '2'}
-  - {type: 其他, offset: 305, content: 娑婆疆域, id: KR6d0248_X_1a-mulu-4, level: '2'}
-  - {type: 其他, offset: 623, content: 東震旦國圖, id: KR6d0248_X_1a-mulu-5, level: '2'}
-  - {type: 其他, offset: 822, content: 南贍部洲圖, id: KR6d0248_X_1a-mulu-6, level: '2'}
-  - {type: 其他, offset: 2683, content: 別胡梵, id: KR6d0248_X_1a-mulu-7, level: '2'}
-  - {type: 其他, offset: 2855, content: 論中, id: KR6d0248_X_1a-mulu-8, level: '2'}
-  - {type: 其他, offset: 2957, content: 一名聞, id: KR6d0248_X_1a-mulu-9, level: '3'}
-  - {type: 其他, offset: 3075, content: 二里分, id: KR6d0248_X_1a-mulu-10, level: '3'}
-  - {type: 其他, offset: 3270, content: 三山王, id: KR6d0248_X_1a-mulu-11, level: '3'}
-  - {type: 其他, offset: 3494, content: 四水源, id: KR6d0248_X_1a-mulu-12, level: '3'}
-  - {type: 其他, offset: 3669, content: 五地臍, id: KR6d0248_X_1a-mulu-13, level: '3'}
-  - {type: 其他, offset: 3813, content: 六輪王, id: KR6d0248_X_1a-mulu-14, level: '3'}
-  - {type: 其他, offset: 3917, content: 七梵字, id: KR6d0248_X_1a-mulu-15, level: '3'}
-  - {type: 其他, offset: 4179, content: 八氣和, id: KR6d0248_X_1a-mulu-16, level: '3'}
-  - {type: 其他, offset: 4536, content: 九道中, id: KR6d0248_X_1a-mulu-17, level: '3'}
-  - {type: 其他, offset: 5546, content: 論僊道, id: KR6d0248_X_1a-mulu-18, level: '2'}
-  - {type: 其他, offset: 6317, content: 斷疑生信, id: KR6d0248_X_1a-mulu-19, level: '2'}
+  - {type: 'cbeta:mulu', offset: 8, content: 一略明南洲, id: KR6d0248_X_1a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13, content: 佛興緣, id: KR6d0248_X_1a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 213, content: 賢劫緣, id: KR6d0248_X_1a-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 305, content: 娑婆疆域, id: KR6d0248_X_1a-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 623, content: 東震旦國圖, id: KR6d0248_X_1a-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 822, content: 南贍部洲圖, id: KR6d0248_X_1a-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2683, content: 別胡梵, id: KR6d0248_X_1a-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2855, content: 論中, id: KR6d0248_X_1a-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2957, content: 一名聞, id: KR6d0248_X_1a-mulu-9, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3075, content: 二里分, id: KR6d0248_X_1a-mulu-10, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3270, content: 三山王, id: KR6d0248_X_1a-mulu-11, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3494, content: 四水源, id: KR6d0248_X_1a-mulu-12, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3669, content: 五地臍, id: KR6d0248_X_1a-mulu-13, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3813, content: 六輪王, id: KR6d0248_X_1a-mulu-14, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3917, content: 七梵字, id: KR6d0248_X_1a-mulu-15, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4179, content: 八氣和, id: KR6d0248_X_1a-mulu-16, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4536, content: 九道中, id: KR6d0248_X_1a-mulu-17, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5546, content: 論僊道, id: KR6d0248_X_1a-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6317, content: 斷疑生信, id: KR6d0248_X_1a-mulu-19, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 7268, content: 法界安立圖卷上之上, id: KR6d0248_X_1a-juan-end, juan_n: 1a, jhead: 法界安立圖卷上之上}
 metadata:
   title: 法界安立圖
@@ -36,4 +36,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X57/X57n0972.xml
     old_id: X57n0972
-hash: sha256:1a77a4b9f9d08d275aa7aa2d227273eda6d98f5f7abe05ac8aa524f25c0a9769
+hash: sha256:16b1be513ccce601999223a730dcc118bbbfe2045b4aa7e51731202f506933e8

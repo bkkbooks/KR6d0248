@@ -8,25 +8,25 @@ body:
   hash: sha256:0de0ae6e945607a0eeaa45eebfcff763ca3332b649efc2d718c17a81acadc361
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法界安立圖卷下之下, id: KR6d0248_X_3b-juan-start, juan_n: 3b, jhead: 法界安立圖卷下之下}
-  - {type: 其他, offset: 92, content: 六研窮法界, id: KR6d0248_X_3b-mulu-1, level: '1'}
-  - {type: 其他, offset: 290, content: 十方剎海圖, id: KR6d0248_X_3b-mulu-2, level: '2'}
-  - {type: 其他, offset: 549, content: 釋大數名, id: KR6d0248_X_3b-mulu-3, level: '2'}
-  - {type: 其他, offset: 953, content: 通觀剎海, id: KR6d0248_X_3b-mulu-4, level: '2'}
-  - {type: 其他, offset: 1633, content: 翱翔法界, id: KR6d0248_X_3b-mulu-5, level: '2'}
-  - {type: 其他, offset: 2745, content: 佛光觀, id: KR6d0248_X_3b-mulu-6, level: '2'}
-  - {type: 其他, offset: 3039, content: 法界無盡, id: KR6d0248_X_3b-mulu-7, level: '2'}
-  - {type: 其他, offset: 3302, content: 七法界總論, id: KR6d0248_X_3b-mulu-8, level: '1'}
-  - {type: 其他, offset: 3307, content: 四土圓融圖, id: KR6d0248_X_3b-mulu-9, level: '2'}
-  - {type: 其他, offset: 3450, content: 依正通論, id: KR6d0248_X_3b-mulu-10, level: '2'}
-  - {type: 其他, offset: 4031, content: 四土淨穢, id: KR6d0248_X_3b-mulu-11, level: '2'}
-  - {type: 其他, offset: 4329, content: 五土淨穢, id: KR6d0248_X_3b-mulu-12, level: '2'}
-  - {type: 其他, offset: 4534, content: 同處異見, id: KR6d0248_X_3b-mulu-13, level: '2'}
-  - {type: 其他, offset: 5282, content: 色因識變圖, id: KR6d0248_X_3b-mulu-14, level: '2'}
-  - {type: 其他, offset: 5584, content: 共不共義, id: KR6d0248_X_3b-mulu-15, level: '2'}
-  - {type: 其他, offset: 6058, content: 自在不自在義, id: KR6d0248_X_3b-mulu-16, level: '2'}
-  - {type: 其他, offset: 6925, content: 心造法界圖, id: KR6d0248_X_3b-mulu-17, level: '2'}
-  - {type: 其他, offset: 7553, content: 一念具三千圖, id: KR6d0248_X_3b-mulu-18, level: '2'}
-  - {type: 其他, offset: 7694, content: 法界直指圖, id: KR6d0248_X_3b-mulu-19, level: '2'}
+  - {type: 'cbeta:mulu', offset: 92, content: 六研窮法界, id: KR6d0248_X_3b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 290, content: 十方剎海圖, id: KR6d0248_X_3b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 549, content: 釋大數名, id: KR6d0248_X_3b-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 953, content: 通觀剎海, id: KR6d0248_X_3b-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1633, content: 翱翔法界, id: KR6d0248_X_3b-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2745, content: 佛光觀, id: KR6d0248_X_3b-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3039, content: 法界無盡, id: KR6d0248_X_3b-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3302, content: 七法界總論, id: KR6d0248_X_3b-mulu-8, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3307, content: 四土圓融圖, id: KR6d0248_X_3b-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3450, content: 依正通論, id: KR6d0248_X_3b-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4031, content: 四土淨穢, id: KR6d0248_X_3b-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4329, content: 五土淨穢, id: KR6d0248_X_3b-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4534, content: 同處異見, id: KR6d0248_X_3b-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5282, content: 色因識變圖, id: KR6d0248_X_3b-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5584, content: 共不共義, id: KR6d0248_X_3b-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6058, content: 自在不自在義, id: KR6d0248_X_3b-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6925, content: 心造法界圖, id: KR6d0248_X_3b-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7553, content: 一念具三千圖, id: KR6d0248_X_3b-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7694, content: 法界直指圖, id: KR6d0248_X_3b-mulu-19, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 8317, content: 法界安立圖卷下之下終, id: KR6d0248_X_3b-juan-end, juan_n: 3b, jhead: 法界安立圖卷下之下終}
 metadata:
   title: 法界安立圖
@@ -36,4 +36,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X57/X57n0972.xml
     old_id: X57n0972
-hash: sha256:a434abe6e5d7d769d4f0349ad48f564eefa50b37937885cfdd40c7124d3dc6e3
+hash: sha256:d9fafe74f939b6e9f3c3f6b01e72165cc9a2306e90f66135fd37e9d00616327f

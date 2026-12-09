@@ -8,28 +8,28 @@ body:
   hash: sha256:f26fcb1da3c5867497cc3113d74af1fa05010b2163cd9f7dca539e9f633e6b3a
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 法界安立圖卷下之上, id: KR6d0248_X_3a-juan-start, juan_n: 3a, jhead: 法界安立圖卷下之上}
-  - {type: 其他, offset: 7, content: 五遊諸佛剎, id: KR6d0248_X_3a-mulu-1, level: '1'}
-  - {type: 其他, offset: 12, content: 目次, id: KR6d0248_X_3a-mulu-2, level: '2'}
-  - {type: 其他, offset: 103, content: 釋總題, id: KR6d0248_X_3a-mulu-3, level: '2'}
-  - {type: 其他, offset: 175, content: 十方佛剎圖, id: KR6d0248_X_3a-mulu-4, level: '2'}
-  - {type: 其他, offset: 375, content: 東方淨土, id: KR6d0248_X_3a-mulu-5, level: '2'}
-  - {type: 其他, offset: 656, content: 西方淨土圖, id: KR6d0248_X_3a-mulu-6, level: '2'}
-  - {type: 其他, offset: 661, content: 西方淨土, id: KR6d0248_X_3a-mulu-7, level: '2'}
-  - {type: 其他, offset: 805, content: 七寶嚴地, id: KR6d0248_X_3a-mulu-8, level: '2'}
-  - {type: 其他, offset: 937, content: 七寶宮宇, id: KR6d0248_X_3a-mulu-9, level: '2'}
-  - {type: 其他, offset: 1057, content: 蓮華浴池, id: KR6d0248_X_3a-mulu-10, level: '2'}
-  - {type: 其他, offset: 1239, content: 行樹樂音, id: KR6d0248_X_3a-mulu-11, level: '2'}
-  - {type: 其他, offset: 1336, content: 寶網舒光, id: KR6d0248_X_3a-mulu-12, level: '2'}
-  - {type: 其他, offset: 1392, content: 頂光遠照, id: KR6d0248_X_3a-mulu-13, level: '2'}
-  - {type: 其他, offset: 1482, content: 化禽演法, id: KR6d0248_X_3a-mulu-14, level: '2'}
-  - {type: 其他, offset: 1534, content: 壽命長遠, id: KR6d0248_X_3a-mulu-15, level: '2'}
-  - {type: 其他, offset: 1592, content: 往生正因, id: KR6d0248_X_3a-mulu-16, level: '2'}
-  - {type: 其他, offset: 1913, content: 疑城示謫, id: KR6d0248_X_3a-mulu-17, level: '2'}
-  - {type: 其他, offset: 2027, content: 正報總說, id: KR6d0248_X_3a-mulu-18, level: '2'}
-  - {type: 其他, offset: 2621, content: 一浮幢佛剎圖, id: KR6d0248_X_3a-mulu-19, level: '2'}
-  - {type: 其他, offset: 4157, content: 十浮幢佛剎圖, id: KR6d0248_X_3a-mulu-20, level: '2'}
-  - {type: 其他, offset: 5513, content: 華藏業因, id: KR6d0248_X_3a-mulu-21, level: '2'}
-  - {type: 其他, offset: 6144, content: 釋華藏名, id: KR6d0248_X_3a-mulu-22, level: '2'}
+  - {type: 'cbeta:mulu', offset: 7, content: 五遊諸佛剎, id: KR6d0248_X_3a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12, content: 目次, id: KR6d0248_X_3a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 103, content: 釋總題, id: KR6d0248_X_3a-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 175, content: 十方佛剎圖, id: KR6d0248_X_3a-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 375, content: 東方淨土, id: KR6d0248_X_3a-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 656, content: 西方淨土圖, id: KR6d0248_X_3a-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 661, content: 西方淨土, id: KR6d0248_X_3a-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 805, content: 七寶嚴地, id: KR6d0248_X_3a-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 937, content: 七寶宮宇, id: KR6d0248_X_3a-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1057, content: 蓮華浴池, id: KR6d0248_X_3a-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1239, content: 行樹樂音, id: KR6d0248_X_3a-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1336, content: 寶網舒光, id: KR6d0248_X_3a-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1392, content: 頂光遠照, id: KR6d0248_X_3a-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1482, content: 化禽演法, id: KR6d0248_X_3a-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1534, content: 壽命長遠, id: KR6d0248_X_3a-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1592, content: 往生正因, id: KR6d0248_X_3a-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1913, content: 疑城示謫, id: KR6d0248_X_3a-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2027, content: 正報總說, id: KR6d0248_X_3a-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2621, content: 一浮幢佛剎圖, id: KR6d0248_X_3a-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4157, content: 十浮幢佛剎圖, id: KR6d0248_X_3a-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5513, content: 華藏業因, id: KR6d0248_X_3a-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6144, content: 釋華藏名, id: KR6d0248_X_3a-mulu-22, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 6319, content: 法界安立圖卷下之上, id: KR6d0248_X_3a-juan-end, juan_n: 3a, jhead: 法界安立圖卷下之上}
 metadata:
   title: 法界安立圖
@@ -39,4 +39,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X57/X57n0972.xml
     old_id: X57n0972
-hash: sha256:0c172de067b98f85f8303b70337aa4081d3cff8f683649c14167afed915eac42
+hash: sha256:32fb08b7a6d6d572c015fbdfadb127888d602c4fecce5f5dc034d7466b3229f4
