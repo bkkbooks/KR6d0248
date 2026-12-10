@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6d0248/v1
 canonical_location: https://kanripo.org/bkk/KR6d0248/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 法界安立圖
   identifiers:
@@ -18,599 +18,1468 @@ metadata:
   edition:
     short: bkk
 editions:
-- {short: 卍續, label: 卍續, source_xml_id: wit.orig}
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
 assets:
   parts:
-  - {seq: 0, filename: KR6d0248_000.yaml, hash: 'sha256:64508e62c3c00bdd6d8f69e34f657769677f25815e481343ccdcbbda03939a49'}
-  - {seq: 2, filename: KR6d0248_002.yaml, hash: 'sha256:16b1be513ccce601999223a730dcc118bbbfe2045b4aa7e51731202f506933e8'}
-  - {seq: 3, filename: KR6d0248_003.yaml, hash: 'sha256:6b6ebdfa60d4ce4a56db29f7c443f9a5df1009ba2c6433619a59368aa588f691'}
-  - {seq: 4, filename: KR6d0248_004.yaml, hash: 'sha256:8e02b1ace27db1a328a0a5e217a0b58a7da60683fc1e98aa7885d7100e848339'}
-  - {seq: 5, filename: KR6d0248_005.yaml, hash: 'sha256:394184ff39215d89860f1953b2faa36ff6eb0719b0dd9bd826c6498a7df63824'}
-  - {seq: 6, filename: KR6d0248_006.yaml, hash: 'sha256:32fb08b7a6d6d572c015fbdfadb127888d602c4fecce5f5dc034d7466b3229f4'}
-  - {seq: 7, filename: KR6d0248_007.yaml, hash: 'sha256:d9fafe74f939b6e9f3c3f6b01e72165cc9a2306e90f66135fd37e9d00616327f'}
+  - {seq: 0, filename: KR6d0248_000.yaml, hash: 'sha256:2f42d17f8a38c87415ece615481d3a3ef51c0cd4ca2ea6c2dea17857e04b0bb1'}
+  - {seq: 2, filename: KR6d0248_002.yaml, hash: 'sha256:c99d5ec5d7b51d7aac047d2555d87608b18b81205b67794acf7780e658bef50b'}
+  - {seq: 3, filename: KR6d0248_003.yaml, hash: 'sha256:d892e4d232387b4c6d4312544386b15be3ebe6b63a90d8521be81d892412ce63'}
+  - {seq: 4, filename: KR6d0248_004.yaml, hash: 'sha256:27f58109455a86f4410f4d809ed10159dc3bfd1ce556b21934a9c17950f0eeab'}
+  - {seq: 5, filename: KR6d0248_005.yaml, hash: 'sha256:2f9853937bc9280e48c6a6d517eb3d6b766e8ee53ae802a4b2236403c38a254f'}
+  - {seq: 6, filename: KR6d0248_006.yaml, hash: 'sha256:a86ca57e6bf28ccafc007c110fb4b2e312a56509ed96b830ce40d655937d387e'}
+  - {seq: 7, filename: KR6d0248_007.yaml, hash: 'sha256:20879ae06a5340608df54fd14f2ac7b249eb780bbeecb90687d04aa604af852d'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0248_000.markers.yaml, hash: 'sha256:8140d875047d090842334bbc780e52a6fd54b4f933e9ba81b139b8f42888ca22'}
-  - {seq: 2, role: markers, filename: assets/KR6d0248_002.markers.yaml, hash: 'sha256:68cd0154ad94d6bfb047eb25f4205a4833b5988a2f7354b59494f02c362c257c'}
-  - {seq: 3, role: markers, filename: assets/KR6d0248_003.markers.yaml, hash: 'sha256:27e50772cb93a0f9f56c1fe0c8178151361a609b26e8fb1286d4ae772ce76b2c'}
-  - {seq: 4, role: markers, filename: assets/KR6d0248_004.markers.yaml, hash: 'sha256:37b61caec1c365a89c06b7d2f923c238c0b2a741b7c9455d616aedacea5e31ee'}
-  - {seq: 5, role: markers, filename: assets/KR6d0248_005.markers.yaml, hash: 'sha256:ff5a0894b885829ebe757f4393ec07d372161586c8ff512f2c06e209397a2abe'}
-  - {seq: 6, role: markers, filename: assets/KR6d0248_006.markers.yaml, hash: 'sha256:562741cf256276436831fcd3590c93ca576d1a9d7ede99ec6840263d55e1d180'}
-  - {seq: 7, role: markers, filename: assets/KR6d0248_007.markers.yaml, hash: 'sha256:3804e9d5c2aa0fec14d8ab6767c05ba40d8c1601a3b56fa2f5446eee84d7f395'}
+  - {seq: 0, role: markers, filename: assets/KR6d0248_000.markers.yaml, hash: 'sha256:f469be2e8e12e5356807b2ecdbea7c18b171e8798a84bb785eef096aa21e385b'}
+  - {seq: 2, role: markers, filename: assets/KR6d0248_002.markers.yaml, hash: 'sha256:84b6cc816cb513f1f611e997a41e93dd5555b6e4c8f4a848b27402ec3586da23'}
+  - {seq: 3, role: markers, filename: assets/KR6d0248_003.markers.yaml, hash: 'sha256:c4a2a3bafe0f02bf8440d4e4c5c56c00213d509d0217b500389fe9bc97634582'}
+  - {seq: 4, role: markers, filename: assets/KR6d0248_004.markers.yaml, hash: 'sha256:bfae9ca0685e48409cedc64f2e11e9f0c3f89f8ca0f40fb52784ee2d3bb84e23'}
+  - {seq: 5, role: markers, filename: assets/KR6d0248_005.markers.yaml, hash: 'sha256:113b8eff5577caa6d4ceebb0532a6158801faed6e2834ef8e7ebb128b000f657'}
+  - {seq: 6, role: markers, filename: assets/KR6d0248_006.markers.yaml, hash: 'sha256:6d680b3c9631eb877e452d79c7ec4a79c88756abcb871a23f871955622397236'}
+  - {seq: 7, role: markers, filename: assets/KR6d0248_007.markers.yaml, hash: 'sha256:a95eee3fc68565a7593244649b986b842c987b272e08eab675fcf7891743fcc7'}
 table_of_contents:
-- ref: {seq: 0, marker_id: KR6d0248_X_000-mulu-1, span: [front, 0, 0]}
+- ref:
+    seq: 0
+    marker_id: KR6d0248_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
   label: No. 972-A 法界安立圖自序
   type: mulu
   level: 1
-- ref: {seq: 0, marker_id: KR6d0248_X_000-mulu-2, span: [front, 499, 499]}
+- ref:
+    seq: 0
+    marker_id: KR6d0248_X_000-mulu-2
+    span:
+    - front
+    - 499
+    - 499
   label: 法界安立圖總目
   type: mulu
   level: 1
-- ref: {seq: 0, marker_id: KR6d0248_X_000-mulu-3, span: [front, 703, 703]}
+- ref:
+    seq: 0
+    marker_id: KR6d0248_X_000-mulu-3
+    span:
+    - front
+    - 703
+    - 703
   label: 法界安立圖別目卷上之上
   type: mulu
   level: 1
-- ref: {seq: 0, marker_id: KR6d0248_X_000-mulu-4, span: [front, 782, 782]}
+- ref:
+    seq: 0
+    marker_id: KR6d0248_X_000-mulu-4
+    span:
+    - front
+    - 782
+    - 782
   label: 題注
   type: mulu
   level: 1
-- ref: {seq: 2, marker_id: KR6d0248_X_1a-juan-start, span: [body, 0, 7268]}
+- ref:
+    seq: 2
+    marker_id: KR6d0248_X_1a-juan-start
+    span:
+    - body
+    - 0
+    - 7268
   label: 法界安立圖卷上之上
   type: juan
   level: 1
-- ref: {seq: 2, marker_id: KR6d0248_X_1a-mulu-1, span: [body, 8, 8]}
+- ref:
+    seq: 2
+    marker_id: KR6d0248_X_1a-mulu-1
+    span:
+    - body
+    - 8
+    - 8
   label: 一略明南洲
   type: mulu
   level: 1
-- ref: {seq: 2, marker_id: KR6d0248_X_1a-mulu-2, span: [body, 13, 13]}
+- ref:
+    seq: 2
+    marker_id: KR6d0248_X_1a-mulu-2
+    span:
+    - body
+    - 13
+    - 13
   label: 佛興緣
   type: mulu
   level: 2
-- ref: {seq: 2, marker_id: KR6d0248_X_1a-mulu-3, span: [body, 213, 213]}
+- ref:
+    seq: 2
+    marker_id: KR6d0248_X_1a-mulu-3
+    span:
+    - body
+    - 213
+    - 213
   label: 賢劫緣
   type: mulu
   level: 2
-- ref: {seq: 2, marker_id: KR6d0248_X_1a-mulu-4, span: [body, 305, 305]}
+- ref:
+    seq: 2
+    marker_id: KR6d0248_X_1a-mulu-4
+    span:
+    - body
+    - 305
+    - 305
   label: 娑婆疆域
   type: mulu
   level: 2
-- ref: {seq: 2, marker_id: KR6d0248_X_1a-mulu-5, span: [body, 623, 623]}
+- ref:
+    seq: 2
+    marker_id: KR6d0248_X_1a-mulu-5
+    span:
+    - body
+    - 623
+    - 623
   label: 東震旦國圖
   type: mulu
   level: 2
-- ref: {seq: 2, marker_id: KR6d0248_X_1a-mulu-6, span: [body, 822, 822]}
+- ref:
+    seq: 2
+    marker_id: KR6d0248_X_1a-mulu-6
+    span:
+    - body
+    - 822
+    - 822
   label: 南贍部洲圖
   type: mulu
   level: 2
-- ref: {seq: 2, marker_id: KR6d0248_X_1a-mulu-7, span: [body, 2683, 2683]}
+- ref:
+    seq: 2
+    marker_id: KR6d0248_X_1a-mulu-7
+    span:
+    - body
+    - 2683
+    - 2683
   label: 別胡梵
   type: mulu
   level: 2
-- ref: {seq: 2, marker_id: KR6d0248_X_1a-mulu-8, span: [body, 2855, 2855]}
+- ref:
+    seq: 2
+    marker_id: KR6d0248_X_1a-mulu-8
+    span:
+    - body
+    - 2855
+    - 2855
   label: 論中
   type: mulu
   level: 2
-- ref: {seq: 2, marker_id: KR6d0248_X_1a-mulu-9, span: [body, 2957, 2957]}
+- ref:
+    seq: 2
+    marker_id: KR6d0248_X_1a-mulu-9
+    span:
+    - body
+    - 2957
+    - 2957
   label: 一名聞
   type: mulu
   level: 3
-- ref: {seq: 2, marker_id: KR6d0248_X_1a-mulu-10, span: [body, 3075, 3075]}
+- ref:
+    seq: 2
+    marker_id: KR6d0248_X_1a-mulu-10
+    span:
+    - body
+    - 3075
+    - 3075
   label: 二里分
   type: mulu
   level: 3
-- ref: {seq: 2, marker_id: KR6d0248_X_1a-mulu-11, span: [body, 3270, 3270]}
+- ref:
+    seq: 2
+    marker_id: KR6d0248_X_1a-mulu-11
+    span:
+    - body
+    - 3270
+    - 3270
   label: 三山王
   type: mulu
   level: 3
-- ref: {seq: 2, marker_id: KR6d0248_X_1a-mulu-12, span: [body, 3494, 3494]}
+- ref:
+    seq: 2
+    marker_id: KR6d0248_X_1a-mulu-12
+    span:
+    - body
+    - 3494
+    - 3494
   label: 四水源
   type: mulu
   level: 3
-- ref: {seq: 2, marker_id: KR6d0248_X_1a-mulu-13, span: [body, 3669, 3669]}
+- ref:
+    seq: 2
+    marker_id: KR6d0248_X_1a-mulu-13
+    span:
+    - body
+    - 3669
+    - 3669
   label: 五地臍
   type: mulu
   level: 3
-- ref: {seq: 2, marker_id: KR6d0248_X_1a-mulu-14, span: [body, 3813, 3813]}
+- ref:
+    seq: 2
+    marker_id: KR6d0248_X_1a-mulu-14
+    span:
+    - body
+    - 3813
+    - 3813
   label: 六輪王
   type: mulu
   level: 3
-- ref: {seq: 2, marker_id: KR6d0248_X_1a-mulu-15, span: [body, 3917, 3917]}
+- ref:
+    seq: 2
+    marker_id: KR6d0248_X_1a-mulu-15
+    span:
+    - body
+    - 3917
+    - 3917
   label: 七梵字
   type: mulu
   level: 3
-- ref: {seq: 2, marker_id: KR6d0248_X_1a-mulu-16, span: [body, 4179, 4179]}
+- ref:
+    seq: 2
+    marker_id: KR6d0248_X_1a-mulu-16
+    span:
+    - body
+    - 4179
+    - 4179
   label: 八氣和
   type: mulu
   level: 3
-- ref: {seq: 2, marker_id: KR6d0248_X_1a-mulu-17, span: [body, 4536, 4536]}
+- ref:
+    seq: 2
+    marker_id: KR6d0248_X_1a-mulu-17
+    span:
+    - body
+    - 4536
+    - 4536
   label: 九道中
   type: mulu
   level: 3
-- ref: {seq: 2, marker_id: KR6d0248_X_1a-mulu-18, span: [body, 5546, 5546]}
+- ref:
+    seq: 2
+    marker_id: KR6d0248_X_1a-mulu-18
+    span:
+    - body
+    - 5546
+    - 5546
   label: 論僊道
   type: mulu
   level: 2
-- ref: {seq: 2, marker_id: KR6d0248_X_1a-mulu-19, span: [body, 6317, 6317]}
+- ref:
+    seq: 2
+    marker_id: KR6d0248_X_1a-mulu-19
+    span:
+    - body
+    - 6317
+    - 6317
   label: 斷疑生信
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-juan-start, span: [body, 0, 11778]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-juan-start
+    span:
+    - body
+    - 0
+    - 11778
   label: 法界安立圖卷上之下
   type: juan
   level: 1
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-1, span: [body, 8, 8]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-1
+    span:
+    - body
+    - 8
+    - 8
   label: 二廣步大地
   type: mulu
   level: 1
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-2, span: [body, 13, 13]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-2
+    span:
+    - body
+    - 13
+    - 13
   label: 目次
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-3, span: [body, 121, 121]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-3
+    span:
+    - body
+    - 121
+    - 121
   label: 四大部洲圖
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-4, span: [body, 203, 203]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-4
+    span:
+    - body
+    - 203
+    - 203
   label: 四大部洲說
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-5, span: [body, 1924, 1924]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-5
+    span:
+    - body
+    - 1924
+    - 1924
   label: 業因
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-6, span: [body, 2706, 2706]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-6
+    span:
+    - body
+    - 2706
+    - 2706
   label: 捨報相
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-7, span: [body, 3664, 3664]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-7
+    span:
+    - body
+    - 3664
+    - 3664
   label: 九山八海圖
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-8, span: [body, 3669, 3669]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-8
+    span:
+    - body
+    - 3669
+    - 3669
   label: 九山八海說
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-9, span: [body, 4522, 4522]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-9
+    span:
+    - body
+    - 4522
+    - 4522
   label: 地動緣
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-10, span: [body, 4929, 4929]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-10
+    span:
+    - body
+    - 4929
+    - 4929
   label: 龍王國
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-11, span: [body, 5496, 5496]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-11
+    span:
+    - body
+    - 5496
+    - 5496
   label: 迦樓羅國
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-12, span: [body, 5752, 5752]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-12
+    span:
+    - body
+    - 5752
+    - 5752
   label: 阿修羅國
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-13, span: [body, 6166, 6166]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-13
+    span:
+    - body
+    - 6166
+    - 6166
   label: 天與修羅鬬戰
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-14, span: [body, 7588, 7588]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-14
+    span:
+    - body
+    - 7588
+    - 7588
   label: 身量
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-15, span: [body, 8035, 8035]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-15
+    span:
+    - body
+    - 8035
+    - 8035
   label: 業因
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-16, span: [body, 8341, 8341]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-16
+    span:
+    - body
+    - 8341
+    - 8341
   label: 地獄總名
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-17, span: [body, 8504, 8504]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-17
+    span:
+    - body
+    - 8504
+    - 8504
   label: 一八熱地獄圖
   type: mulu
   level: 3
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-18, span: [body, 8510, 8510]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-18
+    span:
+    - body
+    - 8510
+    - 8510
   label: 熱地獄者
   type: mulu
   level: 4
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-19, span: [body, 8903, 8903]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-19
+    span:
+    - body
+    - 8903
+    - 8903
   label: 十六遊增小地獄圖
   type: mulu
   level: 4
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-20, span: [body, 9210, 9210]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-20
+    span:
+    - body
+    - 9210
+    - 9210
   label: 苦報相
   type: mulu
   level: 4
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-21, span: [body, 10042, 10042]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-21
+    span:
+    - body
+    - 10042
+    - 10042
   label: 二八寒地獄圖
   type: mulu
   level: 3
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-22, span: [body, 10613, 10613]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-22
+    span:
+    - body
+    - 10613
+    - 10613
   label: 三邊小地獄
   type: mulu
   level: 3
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-23, span: [body, 10708, 10708]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-23
+    span:
+    - body
+    - 10708
+    - 10708
   label: 出地獄
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-24, span: [body, 10827, 10827]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-24
+    span:
+    - body
+    - 10827
+    - 10827
   label: 業因
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-25, span: [body, 11120, 11120]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-25
+    span:
+    - body
+    - 11120
+    - 11120
   label: 閻王住處
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-26, span: [body, 11388, 11388]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-26
+    span:
+    - body
+    - 11388
+    - 11388
   label: 餓鬼
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6d0248_X_1b-mulu-27, span: [body, 11593, 11593]}
+- ref:
+    seq: 3
+    marker_id: KR6d0248_X_1b-mulu-27
+    span:
+    - body
+    - 11593
+    - 11593
   label: 畜生
   type: mulu
   level: 2
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-juan-start, span: [body, 0, 10660]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-juan-start
+    span:
+    - body
+    - 0
+    - 10660
   label: 法界安立圖卷中之上
   type: juan
   level: 1
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-1, span: [body, 7, 7]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-1
+    span:
+    - body
+    - 7
+    - 7
   label: 三徧觀三界
   type: mulu
   level: 1
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-2, span: [body, 12, 12]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-2
+    span:
+    - body
+    - 12
+    - 12
   label: 目次
   type: mulu
   level: 2
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-3, span: [body, 107, 107]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-3
+    span:
+    - body
+    - 107
+    - 107
   label: 釋總題
   type: mulu
   level: 2
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-4, span: [body, 196, 196]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-4
+    span:
+    - body
+    - 196
+    - 196
   label: 日天子宮殿
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-5, span: [body, 339, 339]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-5
+    span:
+    - body
+    - 339
+    - 339
   label: 月天子宮殿
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-6, span: [body, 482, 482]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-6
+    span:
+    - body
+    - 482
+    - 482
   label: 日月照用
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-7, span: [body, 1058, 1058]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-7
+    span:
+    - body
+    - 1058
+    - 1058
   label: 氣候寒暑
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-8, span: [body, 1359, 1359]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-8
+    span:
+    - body
+    - 1359
+    - 1359
   label: 星天宮殿圖
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-9, span: [body, 1941, 1941]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-9
+    span:
+    - body
+    - 1941
+    - 1941
   label: 四天王宮圖
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-10, span: [body, 2270, 2270]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-10
+    span:
+    - body
+    - 2270
+    - 2270
   label: 福報化生
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-11, span: [body, 2437, 2437]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-11
+    span:
+    - body
+    - 2437
+    - 2437
   label: 生天業因
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-12, span: [body, 2534, 2534]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-12
+    span:
+    - body
+    - 2534
+    - 2534
   label: 忉利天宮之圖
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-13, span: [body, 4014, 4014]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-13
+    span:
+    - body
+    - 4014
+    - 4014
   label: 業因
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-14, span: [body, 4522, 4522]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-14
+    span:
+    - body
+    - 4522
+    - 4522
   label: 三界次第安立之圖
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-15, span: [body, 4530, 4530]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-15
+    span:
+    - body
+    - 4530
+    - 4530
   label: 三界次第安立說
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-16, span: [body, 5231, 5231]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-16
+    span:
+    - body
+    - 5231
+    - 5231
   label: 諸天身壽
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-17, span: [body, 6124, 6124]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-17
+    span:
+    - body
+    - 6124
+    - 6124
   label: 諸天業因
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-18, span: [body, 6386, 6386]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-18
+    span:
+    - body
+    - 6386
+    - 6386
   label: 天人光明
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-19, span: [body, 6734, 6734]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-19
+    span:
+    - body
+    - 6734
+    - 6734
   label: 飲食精粗
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-20, span: [body, 7112, 7112]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-20
+    span:
+    - body
+    - 7112
+    - 7112
   label: 三界九地
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-21, span: [body, 8300, 8300]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-21
+    span:
+    - body
+    - 8300
+    - 8300
   label: 論諸天主
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-22, span: [body, 8784, 8784]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-22
+    span:
+    - body
+    - 8784
+    - 8784
   label: 四禪四地
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-23, span: [body, 9426, 9426]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-23
+    span:
+    - body
+    - 9426
+    - 9426
   label: 天有凡聖
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-24, span: [body, 9701, 9701]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-24
+    span:
+    - body
+    - 9701
+    - 9701
   label: 三界總別
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-25, span: [body, 9864, 9864]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-25
+    span:
+    - body
+    - 9864
+    - 9864
   label: 五衰退相
   type: mulu
   level: 3
-- ref: {seq: 4, marker_id: KR6d0248_X_2a-mulu-26, span: [body, 10347, 10347]}
+- ref:
+    seq: 4
+    marker_id: KR6d0248_X_2a-mulu-26
+    span:
+    - body
+    - 10347
+    - 10347
   label: 心生六道圖
   type: mulu
   level: 3
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-juan-start, span: [body, 0, 10913]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-juan-start
+    span:
+    - body
+    - 0
+    - 10913
   label: 法界安立圖卷中之下
   type: juan
   level: 1
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-mulu-1, span: [body, 7, 7]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-mulu-1
+    span:
+    - body
+    - 7
+    - 7
   label: 四大千劫量
   type: mulu
   level: 1
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-mulu-2, span: [body, 12, 12]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-mulu-2
+    span:
+    - body
+    - 12
+    - 12
   label: 目次
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-mulu-3, span: [body, 105, 105]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-mulu-3
+    span:
+    - body
+    - 105
+    - 105
   label: 千世界圖
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-mulu-4, span: [body, 109, 109]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-mulu-4
+    span:
+    - body
+    - 109
+    - 109
   label: 大千世界說
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-mulu-5, span: [body, 1369, 1369]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-mulu-5
+    span:
+    - body
+    - 1369
+    - 1369
   label: 大千攝禪之圖
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-mulu-6, span: [body, 1375, 1375]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-mulu-6
+    span:
+    - body
+    - 1375
+    - 1375
   label: 大千增數之圖
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-mulu-7, span: [body, 1550, 1550]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-mulu-7
+    span:
+    - body
+    - 1550
+    - 1550
   label: 劫量總名
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-mulu-8, span: [body, 1725, 1725]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-mulu-8
+    span:
+    - body
+    - 1725
+    - 1725
   label: 成劫
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-mulu-9, span: [body, 2583, 2583]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-mulu-9
+    span:
+    - body
+    - 2583
+    - 2583
   label: 住劫
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-mulu-10, span: [body, 3693, 3693]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-mulu-10
+    span:
+    - body
+    - 3693
+    - 3693
   label: 壞劫
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-mulu-11, span: [body, 4624, 4624]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-mulu-11
+    span:
+    - body
+    - 4624
+    - 4624
   label: 空劫
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-mulu-12, span: [body, 4692, 4692]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-mulu-12
+    span:
+    - body
+    - 4692
+    - 4692
   label: 大劫成壞循環之圖
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-mulu-13, span: [body, 5024, 5024]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-mulu-13
+    span:
+    - body
+    - 5024
+    - 5024
   label: 小劫增減循環之圖
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-mulu-14, span: [body, 6248, 6248]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-mulu-14
+    span:
+    - body
+    - 6248
+    - 6248
   label: 增劫
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-mulu-15, span: [body, 6333, 6333]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-mulu-15
+    span:
+    - body
+    - 6333
+    - 6333
   label: 減劫
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-mulu-16, span: [body, 6464, 6464]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-mulu-16
+    span:
+    - body
+    - 6464
+    - 6464
   label: 增劫四輪王
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-mulu-17, span: [body, 6771, 6771]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-mulu-17
+    span:
+    - body
+    - 6771
+    - 6771
   label: 減劫小三災
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-mulu-18, span: [body, 8387, 8387]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-mulu-18
+    span:
+    - body
+    - 8387
+    - 8387
   label: 大三災相
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-mulu-19, span: [body, 8980, 8980]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-mulu-19
+    span:
+    - body
+    - 8980
+    - 8980
   label: 三災經劫圖
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-mulu-20, span: [body, 9415, 9415]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-mulu-20
+    span:
+    - body
+    - 9415
+    - 9415
   label: 三大劫佛興之圖
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6d0248_X_2b-mulu-21, span: [body, 10177, 10177]}
+- ref:
+    seq: 5
+    marker_id: KR6d0248_X_2b-mulu-21
+    span:
+    - body
+    - 10177
+    - 10177
   label: 紀劫年數
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-juan-start, span: [body, 0, 6319]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-juan-start
+    span:
+    - body
+    - 0
+    - 6319
   label: 法界安立圖卷下之上
   type: juan
   level: 1
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-1, span: [body, 7, 7]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-1
+    span:
+    - body
+    - 7
+    - 7
   label: 五遊諸佛剎
   type: mulu
   level: 1
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-2, span: [body, 12, 12]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-2
+    span:
+    - body
+    - 12
+    - 12
   label: 目次
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-3, span: [body, 103, 103]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-3
+    span:
+    - body
+    - 103
+    - 103
   label: 釋總題
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-4, span: [body, 175, 175]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-4
+    span:
+    - body
+    - 175
+    - 175
   label: 十方佛剎圖
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-5, span: [body, 375, 375]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-5
+    span:
+    - body
+    - 375
+    - 375
   label: 東方淨土
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-6, span: [body, 656, 656]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-6
+    span:
+    - body
+    - 656
+    - 656
   label: 西方淨土圖
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-7, span: [body, 661, 661]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-7
+    span:
+    - body
+    - 661
+    - 661
   label: 西方淨土
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-8, span: [body, 805, 805]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-8
+    span:
+    - body
+    - 805
+    - 805
   label: 七寶嚴地
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-9, span: [body, 937, 937]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-9
+    span:
+    - body
+    - 937
+    - 937
   label: 七寶宮宇
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-10, span: [body, 1057, 1057]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-10
+    span:
+    - body
+    - 1057
+    - 1057
   label: 蓮華浴池
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-11, span: [body, 1239, 1239]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-11
+    span:
+    - body
+    - 1239
+    - 1239
   label: 行樹樂音
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-12, span: [body, 1336, 1336]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-12
+    span:
+    - body
+    - 1336
+    - 1336
   label: 寶網舒光
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-13, span: [body, 1392, 1392]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-13
+    span:
+    - body
+    - 1392
+    - 1392
   label: 頂光遠照
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-14, span: [body, 1482, 1482]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-14
+    span:
+    - body
+    - 1482
+    - 1482
   label: 化禽演法
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-15, span: [body, 1534, 1534]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-15
+    span:
+    - body
+    - 1534
+    - 1534
   label: 壽命長遠
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-16, span: [body, 1592, 1592]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-16
+    span:
+    - body
+    - 1592
+    - 1592
   label: 往生正因
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-17, span: [body, 1913, 1913]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-17
+    span:
+    - body
+    - 1913
+    - 1913
   label: 疑城示謫
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-18, span: [body, 2027, 2027]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-18
+    span:
+    - body
+    - 2027
+    - 2027
   label: 正報總說
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-19, span: [body, 2621, 2621]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-19
+    span:
+    - body
+    - 2621
+    - 2621
   label: 一浮幢佛剎圖
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-20, span: [body, 4157, 4157]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-20
+    span:
+    - body
+    - 4157
+    - 4157
   label: 十浮幢佛剎圖
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-21, span: [body, 5513, 5513]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-21
+    span:
+    - body
+    - 5513
+    - 5513
   label: 華藏業因
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6d0248_X_3a-mulu-22, span: [body, 6144, 6144]}
+- ref:
+    seq: 6
+    marker_id: KR6d0248_X_3a-mulu-22
+    span:
+    - body
+    - 6144
+    - 6144
   label: 釋華藏名
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6d0248_X_3b-juan-start, span: [body, 0, 8317]}
+- ref:
+    seq: 7
+    marker_id: KR6d0248_X_3b-juan-start
+    span:
+    - body
+    - 0
+    - 8317
   label: 法界安立圖卷下之下
   type: juan
   level: 1
-- ref: {seq: 7, marker_id: KR6d0248_X_3b-mulu-1, span: [body, 92, 92]}
+- ref:
+    seq: 7
+    marker_id: KR6d0248_X_3b-mulu-1
+    span:
+    - body
+    - 92
+    - 92
   label: 六研窮法界
   type: mulu
   level: 1
-- ref: {seq: 7, marker_id: KR6d0248_X_3b-mulu-2, span: [body, 290, 290]}
+- ref:
+    seq: 7
+    marker_id: KR6d0248_X_3b-mulu-2
+    span:
+    - body
+    - 290
+    - 290
   label: 十方剎海圖
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6d0248_X_3b-mulu-3, span: [body, 549, 549]}
+- ref:
+    seq: 7
+    marker_id: KR6d0248_X_3b-mulu-3
+    span:
+    - body
+    - 549
+    - 549
   label: 釋大數名
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6d0248_X_3b-mulu-4, span: [body, 953, 953]}
+- ref:
+    seq: 7
+    marker_id: KR6d0248_X_3b-mulu-4
+    span:
+    - body
+    - 953
+    - 953
   label: 通觀剎海
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6d0248_X_3b-mulu-5, span: [body, 1633, 1633]}
+- ref:
+    seq: 7
+    marker_id: KR6d0248_X_3b-mulu-5
+    span:
+    - body
+    - 1633
+    - 1633
   label: 翱翔法界
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6d0248_X_3b-mulu-6, span: [body, 2745, 2745]}
+- ref:
+    seq: 7
+    marker_id: KR6d0248_X_3b-mulu-6
+    span:
+    - body
+    - 2745
+    - 2745
   label: 佛光觀
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6d0248_X_3b-mulu-7, span: [body, 3039, 3039]}
+- ref:
+    seq: 7
+    marker_id: KR6d0248_X_3b-mulu-7
+    span:
+    - body
+    - 3039
+    - 3039
   label: 法界無盡
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6d0248_X_3b-mulu-8, span: [body, 3302, 3302]}
+- ref:
+    seq: 7
+    marker_id: KR6d0248_X_3b-mulu-8
+    span:
+    - body
+    - 3302
+    - 3302
   label: 七法界總論
   type: mulu
   level: 1
-- ref: {seq: 7, marker_id: KR6d0248_X_3b-mulu-9, span: [body, 3307, 3307]}
+- ref:
+    seq: 7
+    marker_id: KR6d0248_X_3b-mulu-9
+    span:
+    - body
+    - 3307
+    - 3307
   label: 四土圓融圖
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6d0248_X_3b-mulu-10, span: [body, 3450, 3450]}
+- ref:
+    seq: 7
+    marker_id: KR6d0248_X_3b-mulu-10
+    span:
+    - body
+    - 3450
+    - 3450
   label: 依正通論
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6d0248_X_3b-mulu-11, span: [body, 4031, 4031]}
+- ref:
+    seq: 7
+    marker_id: KR6d0248_X_3b-mulu-11
+    span:
+    - body
+    - 4031
+    - 4031
   label: 四土淨穢
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6d0248_X_3b-mulu-12, span: [body, 4329, 4329]}
+- ref:
+    seq: 7
+    marker_id: KR6d0248_X_3b-mulu-12
+    span:
+    - body
+    - 4329
+    - 4329
   label: 五土淨穢
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6d0248_X_3b-mulu-13, span: [body, 4534, 4534]}
+- ref:
+    seq: 7
+    marker_id: KR6d0248_X_3b-mulu-13
+    span:
+    - body
+    - 4534
+    - 4534
   label: 同處異見
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6d0248_X_3b-mulu-14, span: [body, 5282, 5282]}
+- ref:
+    seq: 7
+    marker_id: KR6d0248_X_3b-mulu-14
+    span:
+    - body
+    - 5282
+    - 5282
   label: 色因識變圖
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6d0248_X_3b-mulu-15, span: [body, 5584, 5584]}
+- ref:
+    seq: 7
+    marker_id: KR6d0248_X_3b-mulu-15
+    span:
+    - body
+    - 5584
+    - 5584
   label: 共不共義
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6d0248_X_3b-mulu-16, span: [body, 6058, 6058]}
+- ref:
+    seq: 7
+    marker_id: KR6d0248_X_3b-mulu-16
+    span:
+    - body
+    - 6058
+    - 6058
   label: 自在不自在義
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6d0248_X_3b-mulu-17, span: [body, 6925, 6925]}
+- ref:
+    seq: 7
+    marker_id: KR6d0248_X_3b-mulu-17
+    span:
+    - body
+    - 6925
+    - 6925
   label: 心造法界圖
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6d0248_X_3b-mulu-18, span: [body, 7553, 7553]}
+- ref:
+    seq: 7
+    marker_id: KR6d0248_X_3b-mulu-18
+    span:
+    - body
+    - 7553
+    - 7553
   label: 一念具三千圖
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6d0248_X_3b-mulu-19, span: [body, 7694, 7694]}
+- ref:
+    seq: 7
+    marker_id: KR6d0248_X_3b-mulu-19
+    span:
+    - body
+    - 7694
+    - 7694
   label: 法界直指圖
   type: mulu
   level: 2
-hash: sha256:a0778dfcf19ed9de430642ef1f56cc13a3ef8dc0dd167444676f2254ee9f3f3c
+hash: sha256:f31facde2903397994d9aa29938724c6542ccfdec71730ae4f42b3f17f794966
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:7d600940f94de503e3132521405fc8529094b42713edc85acf5913f3e12be769
